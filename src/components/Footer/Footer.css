@@ -1,0 +1,12 @@
+.buttonStyle{
+    background-color: #A04141 !important;
+}
+/* Optional extra styling for hover/focus effects */
+button.buttonStyle:hover {
+  background-color: #b24c4c;
+}
+
+.invertedText {
+  pointer-events: none;
+  user-select: none;
+}
